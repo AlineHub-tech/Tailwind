@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewWeb - Testimonials</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script>tailwind.config={darkMode:'class'}</script>
+<style>
+.fade-in-up {animation:fade-in-up 1s ease-in-out;}
+@keyframes fade-in-up {from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+<!-- Navbar -->
+<nav class="p-6 bg-gray-200 dark:bg-gray-800 flex justify-between items-center shadow-md fade-in-up flex-wrap gap-2">
+  <h1 class="text-xl font-bold text-green-600 dark:text-green-400">NewWeb</h1>
+  <div class="space-x-4 flex flex-wrap">
+    <a href="index.html" class="hover:text-green-500 dark:hover:text-green-300">Home</a>
+    <a href="about.html" class="hover:text-green-500 dark:hover:text-green-300">About</a>
+    <a href="services.html" class="hover:text-green-500 dark:hover:text-green-300">Services</a>
+    <a href="testimonials.html" class="hover:text-green-500 dark:hover:text-green-300">Testimonials</a>
+    <a href="case-studies.html" class="hover:text-green-500 dark:hover:text-green-300">Case Studies</a>
+    <a href="blog.html" class="hover:text-green-500 dark:hover:text-green-300">Blog</a>
+    <a href="contact.html" class="hover:text-green-500 dark:hover:text-green-300">Contact</a>
+    <a href="get-in-touch.html" class="hover:text-green-500 dark:hover:text-green-300">Get in Touch</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="p-12 text-center fade-in-up bg-purple-500 dark:bg-purple-700 text-white rounded-b-lg shadow-lg">
+  <h2 class="text-4xl font-extrabold mb-4">What Our Clients Say</h2>
+  <p class="text-lg max-w-xl mx-auto">Hear from our satisfied clients who trust NewWeb for their digital solutions.</p>
+</header>
+
+<!-- Testimonials Section -->
+<section class="p-8 grid grid-cols-1 md:grid-cols-3 gap-6 fade-in-up">
+  <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform">
+    <p>"NewWeb transformed our online presence! Highly recommend."</p>
+    <h4 class="mt-4 font-bold">John Doe</h4>
+    <p class="text-sm">CEO, Company A</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform">
+    <p>"Professional, responsive, and creative. Great experience."</p>
+    <h4 class="mt-4 font-bold">Jane Smith</h4>
+    <p class="text-sm">Marketing Manager, Company B</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform">
+    <p>"The team delivered on time and exceeded expectations."</p>
+    <h4 class="mt-4 font-bold">Michael Lee</h4>
+    <p class="text-sm">CTO, Company C</p>
+  </div>
+</section>
+
+<footer class="p-6 bg-gray-200 dark:bg-gray-800 text-center fade-in-up mt-12">
+  <p>© 2025 NewWeb Project. All rights reserved.</p>
+</footer>
+
+<script>
+const btn=document.getElementById('toggleDark');
+if(btn){btn.addEventListener('click',()=>{document.documentElement.classList.toggle('dark');});}
+</script>
+</body>
+</html>
+

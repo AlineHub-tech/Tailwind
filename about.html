@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewWeb - About</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script>tailwind.config={darkMode:'class'}</script>
+<style>
+.fade-in-up {animation:fade-in-up 1s ease-in-out;}
+@keyframes fade-in-up {from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+<!-- Navbar -->
+<nav class="p-6 bg-gray-200 dark:bg-gray-800 flex justify-between items-center shadow-md fade-in-up flex-wrap gap-2">
+  <h1 class="text-xl font-bold text-green-600 dark:text-green-400">NewWeb</h1>
+  <div class="space-x-4 flex flex-wrap">
+    <a href="index.html" class="hover:text-green-500 dark:hover:text-green-300">Home</a>
+    <a href="about.html" class="hover:text-green-500 dark:hover:text-green-300">About</a>
+    <a href="services.html" class="hover:text-green-500 dark:hover:text-green-300">Services</a>
+    <a href="testimonials.html" class="hover:text-green-500 dark:hover:text-green-300">Testimonials</a>
+    <a href="case-studies.html" class="hover:text-green-500 dark:hover:text-green-300">Case Studies</a>
+    <a href="blog.html" class="hover:text-green-500 dark:hover:text-green-300">Blog</a>
+    <a href="contact.html" class="hover:text-green-500 dark:hover:text-green-300">Contact</a>
+    <a href="get-in-touch.html" class="hover:text-green-500 dark:hover:text-green-300">Get in Touch</a>
+  </div>
+</nav>
+
+<header class="p-12 text-center fade-in-up bg-green-500 dark:bg-green-700 text-white rounded-b-lg shadow-lg">
+  <h2 class="text-4xl font-extrabold mb-4">About NewWeb</h2>
+  <p class="text-lg max-w-xl mx-auto">Learn more about our mission, vision, and the team behind NewWeb.</p>
+</header>
+
+<section class="p-8 grid grid-cols-1 md:grid-cols-2 gap-6 fade-in-up">
+  <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform">
+    <h3 class="text-xl font-bold mb-2">Our Mission</h3>
+    <p>Deliver modern, responsive, interactive websites that grow businesses.</p>
+  </div>
+  <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform">
+    <h3 class="text-xl font-bold mb-2">Our Vision</h3>
+    <p>Be the leading digital solutions provider offering innovative web services worldwide.</p>
+  </div>
+</section>
+
+<section class="p-8 fade-in-up">
+  <h2 class="text-3xl font-bold mb-6 text-center">Meet the Team</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform text-center">
+      <img src="assets/images/team1.jpg" alt="Team" class="w-24 h-24 mx-auto rounded-full mb-4">
+      <h4 class="font-bold mb-1">Alice Johnson</h4><p>Lead Developer</p>
+    </div>
+    <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform text-center">
+      <img src="assets/images/team2.jpg" alt="Team" class="w-24 h-24 mx-auto rounded-full mb-4">
+      <h4 class="font-bold mb-1">Michael Smith</h4><p>UI/UX Designer</p>
+    </div>
+    <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:scale-105 transition-transform text-center">
+      <img src="assets/images/team3.jpg" alt="Team" class="w-24 h-24 mx-auto rounded-full mb-4">
+      <h4 class="font-bold mb-1">Linda Williams</h4><p>Marketing Specialist</p>
+    </div>
+  </div>
+</section>
+
+<footer class="p-6 bg-gray-200 dark:bg-gray-800 text-center fade-in-up mt-12">
+  <p>© 2025 NewWeb Project. All rights reserved.</p>
+</footer>
+
+<script>
+const btn=document.getElementById('toggleDark');
+if(btn){btn.addEventListener('click',()=>{document.documentElement.classList.toggle('dark');});}
+</script>
+</body>
+</html>
